@@ -1,0 +1,50 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0f0e;
+  --bg-elev: #121917;
+  --veil-rgb: 11, 15, 14;
+  --veil-min: 0.08;
+  --veil-max: 0.46;
+  --ink: #ffffff;         /* Pure Bright White */
+  --mut: #e8f1ec;         /* Crisp Bright Off-White for readable body text */
+  --glass: rgba(13, 20, 17, 0.80);
+  --glass-strong: rgba(13, 20, 17, 0.92);
+  --hero-surface: rgba(13, 20, 17, 0.80);
+  --hero-border: rgba(167, 212, 192, 0.18);
+  --head-surface: transparent;
+  --head-border: transparent;
+  --line: rgba(167, 212, 192, 0.18);
+  --accent: #2dd4bf;      /* Emerald Teal */
+  --accent-2: #f59e0b;    /* Solar Amber / Copper */
+  --accent-3: #34d399;    /* Mint Emerald */
+  --accent-ink: #041511;
+  --hl: rgba(245, 158, 11, 0.25);
+  --shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.7);
+  --radius-lg: 24px;
+  --radius-md: 18px;
+}
+
+/* Warm Sage-Stone & Botanical Teal / Terracotta Light Theme */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #cad5ce;          /* Muted Dusty Sage */
+  --bg-elev: #f6f4ef;
+  --veil-rgb: 20, 32, 27;
+  --veil-min: 0.06;
+  --veil-max: 0.42;
+  --ink: #13201b;         /* Deep Pine Charcoal */
+  --mut: #3c5047;         /* Muted Forest Slate */
+  --glass: rgba(247, 245, 240, 0.86);
+  --glass-strong: rgba(247, 245, 240, 0.95);
+  --hero-surface: rgba(247, 245, 240, 0.82);
+  --hero-border: rgba(19, 32, 27, 0.12);
+  --head-surface: rgba(247, 245, 240, 0.84);
+  --head-border: rgba(19, 32, 27, 0.12);
+  --line: rgba(19, 32, 27, 0.13);
+  --accent: #0e7466;      /* Deep Botanical Teal */
+  --accent-2: #b8500b;    /* Warm Terracotta / Sienna */
+  --accent-3: #059669;    /* Deep Emerald */
+  --accent-ink: #ffffff;
+  --hl: rgba(184, 80, 11, 0.18);
+  --shadow: 0 18px 42px -18px rgba(15, 28, 22, 0.22);
+}
