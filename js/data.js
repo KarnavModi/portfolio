@@ -15,8 +15,8 @@ export const PROFILE = {
   ],
   stats: [
     { value: '3+ yrs', label: 'Python backends, AI/ML & geospatial systems' },
-    { value: '7+ Systems', label: 'End-to-end AI, CV, GIS & backend apps shipped' },
-    { value: 'SAC - ISRO', label: 'Turning orbital imagery into operational insight' }
+    { value: '7+ Systems', label: 'Built end-to-end, never left in demo notebooks' },
+    { value: 'Sac - Isro', label: 'Turning orbital imagery into operational insight' }
   ],
   focusPoints: [
     { title: 'Backend & Distributed Systems:', detail: 'FastAPI, Flask, Paramiko SSH pooling, SqliteHuey workers, SSE streaming, RBAC & CSRF hardening.' },
