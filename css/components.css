@@ -312,8 +312,9 @@ h1 span {
 
 .stat b {
   display: block;
-  font: 800 clamp(20px, 2.2vw, 25px) Sora, sans-serif;
+  font: 800 clamp(17px, 1.75vw, 21px) Sora, sans-serif;
   color: var(--accent-2);
+  white-space: nowrap;
 }
 
 .stat small {
