@@ -140,7 +140,7 @@ export const PROJECTS = [
     bullets: [
       'Decoupled client traffic from remote servers using inverted-control asynchronous polling over Paramiko SSH pools (circuit breakers) and WAL-mode SQLite.',
       'Built multiplexed Pub/Sub Server-Sent Events (SSE) log streaming with clean process supervision, IQR/Z-score anomaly detection, and disk forecasting.',
-      'Secured against RCE via Pydantic allowlists, PBKDF2/Scrypt RBAC, and CSRF; shipped an offline Vue 3 dashboard, Systemd/Nginx setup, and 100% passing Pytest suite.'
+      'Secured against RCE via Pydantic allowlists, PBKDF2/Scrypt RBAC, and CSRF; shipped an offline Vue 3 dashboard, Systemd setup, and 100% passing Pytest suite.'
     ],
     stack: ['Python 3', 'Flask', 'Gunicorn', 'Paramiko', 'SQLite (WAL)', 'SSE', 'Pydantic', 'Vue 3', 'Nginx', 'Pytest']
   },
